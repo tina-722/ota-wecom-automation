@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "product_id": "DEMO-001",
+      "product_name": "Sample city tour",
+      "owner": "Team A",
+      "issue": "Missing description",
+      "status": "open"
+    },
+    {
+      "product_id": "DEMO-002",
+      "product_name": "Sample transfer",
+      "owner": "Team B",
+      "issue": "Missing itinerary",
+      "status": "open"
+    },
+    {
+      "product_id": "DEMO-003",
+      "product_name": "Sample excursion",
+      "owner": "Team A",
+      "issue": "Resolved",
+      "status": "closed"
+    }
+  ]
+}
